@@ -2,7 +2,7 @@
 
 A premium editorial-style Product Detail Page (PDP) built with **React**, **Vite**, **TypeScript**, and **Tailwind CSS**, showcasing the **Aurora Pour-Over Kettle** for the fictional luxury coffeeware brand **Kettle & Co.**
 
-🔗 **Live Demo:** https://kettle-co-store.vercel.app/ *(Update if different)*
+🔗 **Live Demo:** https://kettle-co.vercel.app/
 
 🔗 **Repository:** https://github.com/sudhabanerjeecc/Kettle-Co-Store
 
